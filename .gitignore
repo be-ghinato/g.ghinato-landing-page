@@ -1,0 +1,46 @@
+# ----------------------------------------------------------
+# .gitignore — Giórgia Ghinato Landing Page (raiz do repo)
+# ----------------------------------------------------------
+
+# Reaproveita as regras específicas de build em website/.gitignore.
+# Aqui ficam apenas as exclusões de escopo "não-deploy" do projeto.
+
+# --- opencode (config local com token sensível — NUNCA versionar) ---
+.opencode/
+opencode.json
+
+# --- Validação visual do Playwright MCP (snapshots/screenshots) ---
+.playwright-mcp/
+*.yml.snapshot
+desktop-hero-*.jpeg
+desktop-hero-snapshot.yml
+page-*.yml
+page-*.jpeg
+
+# --- Material de origem (currículo + foto brutos) ---
+CV/
+images/
+
+# --- Artefatos temporários de preview do website/ ---
+*.preview.pid
+*.preview.out
+*.preview.err
+
+# --- Cache do sistema e editores ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# --- Logs ---
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

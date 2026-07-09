@@ -1,0 +1,15 @@
+export const clients: readonly string[] = [
+  'BRDE',
+  'Sesc/SC',
+  'Senac/SC',
+  'Secretaria da Educação SC',
+  'Prefeitura de Pomerode',
+  'FIESC',
+  'SESI',
+  'Governo do Estado de SC',
+  'Portobello',
+  'Bunge',
+  'Tractebel',
+  'Eletrosul',
+  'Intelbras',
+] as const
